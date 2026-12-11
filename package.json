@@ -77,7 +77,7 @@
     "date-fns": "4.4.0",
     "express": "5.3.0",
     "express-session": "1.19.0",
-    "googleapis": "189.0.0",
+    "googleapis": "190.0.0",
     "i18next": "27.2.11",
     "lucide-react": "1.88.0",
     "memorystore": "1.6.8",
