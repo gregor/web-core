@@ -48,7 +48,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "4.3.5",
-    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/jest-dom": "8.0.0",
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",
     "@types/express-session": "1.19.0",
